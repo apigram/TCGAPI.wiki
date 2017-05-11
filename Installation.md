@@ -3,8 +3,8 @@ Installation of the Pokemon Trading Card Game Collection API is fairly simple if
 2. Modify database.php within the protected/config directory to point TCGAPI to the database you are using.
 3. Create the tcgmanager schema/database in the DBMS of your choice.
 4. Run all Yii migrations using the following console commands:
-  * `cd /path/to/webroot/protected`
-  * `yiic migrate up`
+** `cd /path/to/webroot/protected`
+** `yiic migrate up`
 
 This will set up the database to accept API requests from external sources.
 
